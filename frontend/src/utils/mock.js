@@ -37,7 +37,7 @@ export const mockData = {
       location: "Bangalore, India",
       duration: "July 2023 - January 2026",
       highlights: [
-        "Led optimization of BigFix IVR backend infrastructure, reducing data processing time for 50,000+ client records from 3 days to 3 hours",
+        "Led optimization of BigFix IVR backend infrastructure, reducing data processing time for 100,000+ client records from 3 days to 3 hours",
         "Designed and deployed robust mock server architectures for large-scale production environments",
         "Developed advanced techniques for front-end API interception and UI testing",
         "Built PDF Translator using LangChain and Llama models for intelligent document parsing",
@@ -64,7 +64,7 @@ export const mockData = {
       title: "BigFix IVR Platform Engineering",
       description: "End-to-end backend optimization, mock server infrastructure, and automated WebUI testing for BigFix IVR at HCL Technologies",
       achievements: [
-        "Reduced processing time from 3 days to 3 hours for 50,000+ clients through backend optimization and load balancing",
+        "Reduced processing time from 3 days to 3 hours for 100,000+ clients through backend optimization and load balancing",
         "Built enterprise-grade simulated server environments for Tenable.io, Tenable.sc, and Rapid7 APIs, enabling backend performance testing at scale",
         "Developed a Puppeteer-based WebUI automation framework with API interception and real-time performance metrics for early bottleneck detection",
         "Recognized with a white paper publication in the HCL Central Engineering Newsletter"
